@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "local.kineforge.cameramanager",
+  "name": "Camera Manager (experimental)",
+  "version": "0.1.1",
+  "author": "Community prototype",
+  "description": "Local bridge for calibrated camera-only body position observations; no cloud or video upload.",
+  "kind": "input",
+  "entry": "CameraBridge.exe",
+  "permissions": ["pose.read", "observations.submit", "log.write"]
+}
